@@ -1,0 +1,9 @@
+Name,Time,Emotion,Confidence
+Person,14:29:00,sad,0.8
+Person,14:29:05,sad,0.8
+Person,14:29:08,happy,0.8
+Person,14:29:11,surprise,0.8
+Person,14:29:15,happy,0.8
+Person,14:29:18,surprise,0.8
+Person,14:29:21,sad,0.8
+Person,14:29:21,happy,0.8

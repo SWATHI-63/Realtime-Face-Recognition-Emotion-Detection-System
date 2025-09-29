@@ -1,0 +1,15 @@
+Name,DateTime,Emotion,Confidence,Status
+Unknown,2025-09-29 09:46:29,Angry,77.1%,Unknown
+Person_A,2025-09-29 09:46:30,Neutral,89.2%,Present
+Unknown,2025-09-29 09:46:31,Angry,94.9%,Unknown
+Person_C,2025-09-29 09:46:32,Neutral,81.1%,Present
+Person_C,2025-09-29 09:46:33,Angry,93.3%,Present
+Person_C,2025-09-29 09:46:34,Neutral,81.1%,Present
+Person_C,2025-09-29 09:46:35,Neutral,86.4%,Present
+Person_A,2025-09-29 09:49:58,Neutral,72.6%,Present
+Person_A,2025-09-29 09:49:59,Fear,75.4%,Present
+Person_B,2025-09-29 09:50:00,Angry,77.3%,Present
+Unknown,2025-09-29 09:50:01,Surprised,84.4%,Unknown
+Person_C,2025-09-29 09:50:02,Sad,77.2%,Present
+Unknown,2025-09-29 09:50:03,Angry,79.2%,Unknown
+Person_C,2025-09-29 09:50:04,Surprised,75.5%,Present

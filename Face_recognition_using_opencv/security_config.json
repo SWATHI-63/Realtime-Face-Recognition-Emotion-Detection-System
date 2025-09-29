@@ -1,0 +1,29 @@
+{
+  "email_alerts": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "",
+    "sender_password": "",
+    "recipient_emails": []
+  },
+  "sound_alerts": {
+    "enabled": true,
+    "unknown_face_sound": "sounds/alert.wav",
+    "emotion_alert_sound": "sounds/warning.wav"
+  },
+  "voice_alerts": {
+    "enabled": true,
+    "unknown_face_message": "Unknown person detected. Security alert activated.",
+    "emotion_alert_message": "Concerning emotion detected. Please check the situation."
+  },
+  "alert_thresholds": {
+    "emotion_confidence": 0.7,
+    "concerning_emotions": [
+      "angry",
+      "fear",
+      "disgust"
+    ],
+    "unknown_face_confidence": 0.8
+  }
+}

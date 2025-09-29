@@ -1,0 +1,8 @@
+Person_ID,Name,Date,Time,Timestamp,Confidence,First_Emotion,Status,Session_ID
+Person_1,Alex,2025-09-26,10:35 AM,2025-09-26T15:08:56.589640,0.95,Happy,Present,session_001
+Person_2,Sam,2025-09-26,10:37 AM,2025-09-26T15:08:56.589640,0.87,Neutral,Present,session_001
+Person_3,Jordan,2025-09-26,10:42 AM,2025-09-26T15:08:56.589640,0.92,Surprised,Present,session_001
+Alex,happy,2025-09-26,03:18 PM,2025-09-26T15:18:38.280303,0.9,neutral,Present,session_20250926_15
+Sam,neutral,2025-09-26,03:18 PM,2025-09-26T15:18:38.297921,0.8,neutral,Present,session_20250926_15
+Jordan,surprised,2025-09-26,03:18 PM,2025-09-26T15:18:38.304069,0.7,neutral,Present,session_20250926_15
+Taylor,sad,2025-09-26,03:18 PM,2025-09-26T15:18:38.309446,0.600,neutral,Present,session_20250926_15
